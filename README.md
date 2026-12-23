@@ -31,6 +31,22 @@
 
 ---
 
+### 🧠 AI Solutions & Delivery Portfolio
+
+[![AI Solutions](https://img.shields.io/badge/AI%20Solutions-RAG%20%26%20Agents-1E3A8A?style=flat-square)](#)
+[![Coze / Dify](https://img.shields.io/badge/Workflow-Coze%20%2F%20Dify-2563EB?style=flat-square)](#)
+[![MySQL](https://img.shields.io/badge/Database-MySQL%20%26%20SQL-0284C7?style=flat-square)](#)
+[![Java](https://img.shields.io/badge/Backend-Java%20%26%20REST%20API-059669?style=flat-square)](#)
+[![Feishu API](https://img.shields.io/badge/Integration-Feishu%20Bitable%20CRM-0F766E?style=flat-square)](#)
+
+| Project Repository | Focus | Highlights & Deliverables |
+| :--- | :--- | :--- |
+| [**EnterpriseCopilot-AI-PreSales**](https://github.com/pannnnn-cyber/EnterpriseCopilot-AI-PreSales) | **ToB AI Pre-Sales · RAG & Agent** | Hybrid-search RAG + Coze/Dify workflow + Feishu Bitable CRM API integration. **89% BANT tagging accuracy**, **-65% lead prep time**, **<3% hallucination** (N=100). Includes 6-page Solution Whitepaper PDF, Python scorer & eval suite. |
+| [**GeoTrack-WeakNet-Field-Ops**](https://github.com/pannnnn-cyber/GeoTrack-WeakNet-Field-Ops) | **Product PRD · DFX · UAT** | Weak-network mobile field inspection & tamper-proof GPS/EXIF evidence delivery system. 5 PRD modules, **4 edge-case DFX guardrails**, MySQL consistency audit SQL, **25/25 UAT matrix (CSV)** & Ops SOP PDF. |
+| [**EcoSip-AIoT-GTM-Strategy**](https://github.com/pannnnn-cyber/EcoSip-AIoT-GTM-Strategy) | **AIoT GTM · SaaS Modeling** | Smart hardware + Health SaaS dual-flywheel business plan (**60+ surveys**, MoSCoW MVP, **3.4x LTV:CAC**, **Top 20% / 12 teams** in English pitch at UPM). Includes English Executive BP PDF & Python unit economics model. |
+
+---
+
 ### 🚀 Featured Project
 
 #### 📱 [SpendWise — Student Personal Finance & Receipt Tracker](https://github.com/pingwenchao/Group2_SpendWise)
